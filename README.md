@@ -19,7 +19,7 @@ A Python tool that measures **battery health**, **power draw**, and **which proc
 ## Setup
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/VRachana2802/win-battery-analyzer.git
 cd win-battery-analyzer
 pip install -r requirements.txt
 ```
@@ -58,14 +58,15 @@ tests/
 ```
 
 ## Findings on my laptop
-<!-- Fill this in after you run it, with your real numbers. Example format:
-- Battery health: 87% after 210 cycles
-- Average discharge: 9.4 W while active, about 5.1 h runtime
-- `SomeUpdater.exe` used 3% CPU while the laptop was idle, making it the top idle consumer. Disabling it reduced drain from X%/h to Y%/h.
--->
+- **Battery health:** 77.3% of design capacity after 326 charge cycles
+- **Power draw:** 8.87 W average while active, about 4.7 h estimated runtime on a full charge
+- **Logging run:** 704 samples over 1.2 h on battery, with the battery going from 82% to 59%
+- **Top CPU consumers (share of total CPU time on battery):** Chrome about 19%, `svchost.exe` about 10%, VS Code about 7%. `python.exe` ranked first at about 22%, but that is the logger itself, so I ignored it when picking the top consumer.
+- **Idle activity:** no idle period of 5+ minutes was logged in this run, so no idle anomalies were detected.
 
 ## Limitations
 - CPU time is a proxy for energy use. GPU, display, and radio power are not attributed to individual processes.
+- The logger's own `python.exe` process is included in the CPU share.
 - The `powercfg /energy` HTML layout is undocumented, so findings are extracted heuristically.
 
 ## Next steps
