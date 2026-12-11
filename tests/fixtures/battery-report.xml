@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Small hand-written sample used only by the unit tests. -->
+<BatteryReport xmlns="http://schemas.microsoft.com/battery/2012">
+  <Batteries>
+    <Battery>
+      <Id>TEST-BAT-01</Id>
+      <Manufacturer>TestCo</Manufacturer>
+      <Chemistry>LION</Chemistry>
+      <DesignCapacity>50000</DesignCapacity>
+      <FullChargeCapacity>42500</FullChargeCapacity>
+      <CycleCount>210</CycleCount>
+    </Battery>
+  </Batteries>
+  <History>
+    <HistoryEntry LocalStartDate="2026-10-01" LocalEndDate="2026-10-08" DesignCapacity="50000" FullChargeCapacity="44000" />
+    <HistoryEntry LocalStartDate="2026-11-01" LocalEndDate="2026-11-08" DesignCapacity="50000" FullChargeCapacity="43200" />
+    <HistoryEntry LocalStartDate="2026-12-01" LocalEndDate="2026-12-08" DesignCapacity="50000" FullChargeCapacity="42500" />
+  </History>
+  <RecentUsage>
+    <UsageEntry LocalTimestamp="2026-12-10T09:00:00" Ac="0" EntryType="Active" ChargeCapacity="40000" />
+    <UsageEntry LocalTimestamp="2026-12-10T10:00:00" Ac="0" EntryType="Active" ChargeCapacity="30000" />
+    <UsageEntry LocalTimestamp="2026-12-10T11:00:00" Ac="0" EntryType="Suspend" ChargeCapacity="20000" />
+    <UsageEntry LocalTimestamp="2026-12-10T13:00:00" Ac="1" EntryType="Active" ChargeCapacity="19500" />
+  </RecentUsage>
+</BatteryReport>
